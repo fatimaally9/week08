@@ -21,8 +21,8 @@ def insert_incident(date_reported, incident_type, severity, status, description,
         print(f"Error inserting incident: {e}")
         return None
 
-def get_all_incidents():
-    conn = connect_database()
+def get_all_incidents():  
+    conn = connect_database()  
     df = pd.read_sql_query("SELECT * FROM cyber_incidents", conn)
     conn.close()
     return df

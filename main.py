@@ -161,3 +161,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+import pandas as pd
+df = pd.read_csv("DATA/cyber_incidents.csv")
+print("Columns:", df.columns.tolist())
+print("First row:", df.iloc[0].to_dict())

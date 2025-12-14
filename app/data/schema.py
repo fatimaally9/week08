@@ -21,7 +21,7 @@ def create_cyber_incidents_table(conn):
     cursor.execute("""
         CREATE TABLE IF NOT EXISTS cyber_incidents (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
-            date TEXT,
+            date_reported TEXT,
             incident_type TEXT,
             severity TEXT,
             status TEXT,
